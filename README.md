@@ -6,6 +6,7 @@
 
 - GitHub Pages 站点：<https://ligengyin6-lang.github.io/cet4-grammar-notes/>
 - 英语句型专题入口：<https://ligengyin6-lang.github.io/cet4-grammar-notes/sentence-patterns/>
+- 一般疑问句专题：<https://ligengyin6-lang.github.io/cet4-grammar-notes/general-questions.html>
 - 仓库地址：<https://github.com/ligengyin6-lang/cet4-grammar-notes>
 
 ## 内容清单
@@ -13,6 +14,7 @@
 | 页面 | 文件 | 内容说明 |
 | --- | --- | --- |
 | 祈使句考点全解 | `index.html` | 祈使句定义、七种基本句型、Let 句型、祈使句 + and/or、反意疑问与应答、四级考点应用、9 个易错点 |
+| 一般疑问句考点全解 | `general-questions.html` | 定义与语调、八大构成公式、陈述句四步转换法、答语规则、否定疑问句的中英反向陷阱、四级高频考点、与反意疑问句对比、9 个易错点 |
 | 英语句型专题总览 | `sentence-patterns/index.html` | 四个句型专题的入口导航页，含阅读顺序建议 |
 | 01 按结构 · 七种基本句型 | `sentence-patterns/pattern-01-structure.html` | 六个句子成分、SV / SVA / SVO / SVOA / SVP / SVOO / SVOC、SVOC 八种宾补形式、There be 存现句、五组易混辨析 |
 | 02 按用途 · 四大句类 | `sentence-patterns/pattern-02-purpose.html` | 陈述句（含部分否定、否定转移）、四类疑问句（含 14 条反意疑问特殊情况）、祈使句、感叹句三步判断、句类互转 |
@@ -59,6 +61,7 @@
 
 ## 更新记录
 
+- **2026-12-01**：新增《一般疑问句考点全解》（7 大板块、45+ 例句、9 个易错点），发布为 `general-questions.html`，含八大构成公式、四步转换法、否定疑问句答语陷阱与四级听力、阅读考点。
 - **2026-12-01**：新增「英语句型专题」四篇（按结构 / 按用途 / 按复杂度 / 特殊句型），共 170+ 例句、37 个易错点，并新增 `sentence-patterns/index.html` 导航入口；扩充本 README 的内容清单与专题说明。
 - **2026-11-30**：仓库创建，发布《祈使句考点全解》页面（6 大板块、40+ 例句、9 个易错点）。
 
