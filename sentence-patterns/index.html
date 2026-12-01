@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大学英语四级 · 英语句型专题总览</title>
+<style>
+  :root{
+    --ink:#15263a;
+    --ink-soft:#5a6b7e;
+    --brand:#1b4b7a;
+    --brand-deep:#12314f;
+    --accent:#c2562f;
+    --line:#dde5ee;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+    background:#e9eef4;color:var(--ink);line-height:1.6;
+    padding:28px 16px 56px;-webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:960px;margin:0 auto;background:#fff;border-radius:14px;
+    box-shadow:0 12px 36px rgba(18,49,79,.14);overflow:hidden;
+  }
+  .hero{
+    padding:36px 44px 30px;
+    background:linear-gradient(135deg,#12314f 0%,#1b4b7a 62%,#2a6394 100%);
+    color:#fff;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"SENTENCE";position:absolute;right:10px;top:6px;
+    font-family:Georgia,serif;font-size:76px;font-weight:700;letter-spacing:2px;
+    color:rgba(255,255,255,.055);line-height:1;
+  }
+  .kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#9fc3e0;margin-bottom:10px;}
+  .hero h1{font-size:27px;font-weight:700;letter-spacing:.02em;line-height:1.32;}
+  .hero h1 span{color:#ffb98a;}
+  .hero p{margin-top:10px;font-size:13.5px;color:#c9dceb;max-width:650px;}
+
+  .intro{padding:20px 44px 4px;font-size:13px;color:#40536a;}
+  .intro b{color:var(--brand-deep);}
+
+  .grid{padding:18px 44px 10px;display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .item{
+    display:block;text-decoration:none;color:inherit;
+    border:1px solid var(--line);border-radius:10px;background:#f8fbfd;
+    padding:18px 20px;transition:border-color .15s,transform .15s,box-shadow .15s;
+  }
+  .item:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:0 8px 20px rgba(18,49,79,.10);}
+  .item .no{
+    font-family:Georgia,serif;font-size:11px;font-weight:700;color:#fff;
+    background:var(--brand);border-radius:999px;padding:1px 9px;letter-spacing:.06em;
+  }
+  .item h3{font-size:15.5px;margin:9px 0 5px;letter-spacing:.02em;}
+  .item h3 em{font-style:normal;color:var(--accent);}
+  .item p{font-size:12px;color:var(--ink-soft);line-height:1.7;}
+  .item .tag{
+    display:inline-block;margin-top:9px;font-size:11px;color:var(--brand-deep);
+    border-bottom:1px dashed #b9cbdb;
+  }
+
+  .back{margin:14px 44px 0;padding-top:14px;border-top:1px solid var(--line);font-size:12px;}
+  .back a{color:var(--brand-deep);text-decoration:none;border-bottom:1px dashed var(--brand);}
+  .back a:hover{color:var(--accent);border-bottom-color:var(--accent);}
+
+  .foot{
+    padding:20px 44px 26px;font-size:11px;color:#9fb0c0;
+    display:flex;justify-content:space-between;letter-spacing:.05em;
+  }
+
+  @media (max-width:720px){
+    .grid{grid-template-columns:1fr;padding-left:20px;padding-right:20px;}
+    .hero,.intro,.back,.foot{padding-left:20px;padding-right:20px;}
+    .hero::after{display:none;}
+    .foot{flex-direction:column;gap:5px;}
+  }
+
+  @page{size:A4;margin:12mm 10mm;}
+  @media print{
+    body{background:#fff;padding:0;}
+    .sheet{box-shadow:none;border-radius:0;max-width:none;}
+    .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .hero::after{display:none;}
+    .item{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="hero">
+    <div class="kicker">CET-4 · Sentence Patterns</div>
+    <h1>英语句型专题 · <span>四条主线</span></h1>
+    <p>同一个语法内容，可以从四个不同角度切进去：结构、用途、复杂度、特殊变形。四篇互不重复，合起来才是一张完整的句型地图。</p>
+  </header>
+
+  <p class="intro">建议阅读顺序：先看<b>按结构</b>建立骨架意识，再看<b>按用途</b>学会换语气，然后用<b>按复杂度</b>啃长难句，最后用<b>特殊句型</b>补齐考试变形。</p>
+
+  <div class="grid">
+    <a class="item" href="pattern-01-structure.html">
+      <span class="no">01</span>
+      <h3>按结构 · <em>七种基本句型</em></h3>
+      <p>六个句子成分、SV / SVA / SVO / SVOA / SVP / SVOO / SVOC、There be 存现句，以及五组高频易混辨析。</p>
+      <span class="tag">骨架 → 所有长难句的底子</span>
+    </a>
+    <a class="item" href="pattern-02-purpose.html">
+      <span class="no">02</span>
+      <h3>按用途 · <em>四大句类</em></h3>
+      <p>陈述、疑问、祈使、感叹四类句子，含部分否定、四类疑问句与 14 条反意疑问特殊情况。</p>
+      <span class="tag">语气 → 同一句话的四种说法</span>
+    </a>
+    <a class="item" href="pattern-03-complexity.html">
+      <span class="no">03</span>
+      <h3>按复杂度 · <em>简单 / 并列 / 复合</em></h3>
+      <p>数主谓判断法、名词性从句、定语从句、九类状语从句，附长难句四步拆解与彩色标注示例。</p>
+      <span class="tag">长难句 → 阅读提速的核心技能</span>
+    </a>
+    <a class="item" href="pattern-04-special.html">
+      <span class="no">04</span>
+      <h3>特殊句型 · <em>九大结构</em></h3>
+      <p>强调句、完全与部分倒装、省略句、It 句型、比较结构、虚拟语气、独立主格、插入语、被动结构。</p>
+      <span class="tag">变形 → 考试提分的集中火力区</span>
+    </a>
+  </div>
+
+  <div class="back">
+    <a href="../">← 返回语法专题主页（祈使句考点全解）</a>
+  </div>
+
+  <div class="foot">
+    <span>CET-4 语法专题 · 英语句型四条主线</span>
+    <span>个人学习资料，仅供学习交流</span>
+  </div>
+
+</div>
+</body>
+</html>
